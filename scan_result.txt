@@ -1,0 +1,41 @@
+# Nmap 7.97 scan initiated Mon Aug  4 14:48:03 2025 as: nmap -sS -oN scan_result.txt 192.168.29.168/24
+Nmap scan report for reliance.reliance (192.168.29.1)
+Host is up (0.031s latency).
+Not shown: 991 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+80/tcp   open   http
+443/tcp  open   https
+1900/tcp open   upnp
+2869/tcp closed icslap
+7443/tcp open   oracleas-https
+8002/tcp closed teradataordbms
+8080/tcp open   http-proxy
+8200/tcp closed trivnet1
+8443/tcp open   https-alt
+MAC Address: 8C:A3:99:D2:02:DF (Servercom (India) Private Limited)
+
+Nmap scan report for 192.168.29.101
+Host is up (0.0044s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 72:B1:F6:3A:FF:E4 (Unknown)
+
+Nmap scan report for 192.168.29.127
+Host is up (0.25s latency).
+All 1000 scanned ports on 192.168.29.127 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 46:4C:B4:74:F7:8A (Unknown)
+
+Nmap scan report for 192.168.29.168
+Host is up (0.00078s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+2323/tcp open  3d-nfsd
+7070/tcp open  realserver
+
+# Nmap done at Mon Aug  4 14:53:16 2025 -- 256 IP addresses (4 hosts up) scanned in 312.63 seconds
